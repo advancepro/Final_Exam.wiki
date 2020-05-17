@@ -4,6 +4,6 @@ Spring Boot helps people to create their applications which are runnable, and ba
 
 * ### UML DIAGRAM CLASS
 
-![](https://github.com/advancepro/Final_Exam/blob/master/main/diagram.png)
+![uml diagram](https://github.com/advancepro/Final_Exam/blob/master/main/diagram.png)
 
 
